@@ -1,5 +1,11 @@
 [
  {
+  "date": "23/11/2026",
+  "title": "Notícias da semana",
+  "body": "7 itens acrescentados: IOSCO publica relatório final sobre computação quântica e pede que o setor financeiro comece já a migrar para PQC; Google publica na Science testes de contextualidade em até 105 qubits do Willow, acima dos limites clássicos; NIST demonstra na Nature verificação quântica de posição: fótons emaranhados provam onde alguém está, a 195 metros; QuEra e Berkeley Lab publicam na Nature dinâmica quântica em até 180 átomos no Aquila, checada no Perlmutter; Alice & Bob dobra a meta para 2030: 200 qubits lógicos com 3.600 qubits de gato em nove criostatos ligados; NVIDIA, IBM e Fermilab anunciam plataforma de codesign; decodificador da NVIDIA fica até 13.000 vezes mais rápido; IBM e AMD abrem o Pelagos, decodificador em GPU para códigos qLDPC, com escala quase linear em 8 GPUs",
+  "auto": true
+ },
+ {
   "date": "16/11/2026",
   "title": "Notícias da semana",
   "body": "7 itens acrescentados: Benchmark em nove processadores na nuvem: o maior estado GHZ certificado tem 27 qubits em chips de 120 a 156; Atom Computing assina acordo definitivo de até US$ 100 milhões com o Departamento de Comércio dos EUA; ENISA registra o primeiro certificado EUCC de uma plataforma de gestão de chaves pós-quânticas, o Phio TX; Q-CTRL levanta US$ 290 milhões em Série C liderada pela Salesforce Ventures e passa de US$ 1 bilhão de valor; IBM anuncia o Nighthawk r3 de 520 qubits e sistema de 1.040 qubits com dois chips ligados em 2027; Google usa agentes de IA com provas formais em Lean para cortar em até 11 vezes o custo de algoritmos quânticos; D-Wave fatura US$ 4,5 milhões no trimestre e assina acordo de até US$ 100 milhões do CHIPS para máquinas maiores",

@@ -1,5 +1,92 @@
 [
  {
+  "d": "19 nov 2026",
+  "y": "2026",
+  "t": "IOSCO publica relatório final sobre computação quântica e pede que o setor financeiro comece já a migrar para PQC",
+  "w": "A organização que reúne reguladores de valores mobiliários de mais de 130 jurisdições, entre eles a CVM, publicou o relatório FR/07/26, baseado em pesquisa de março de 2026 com 20 autoridades e até 13 empresas reguladas. Nenhuma jurisdição relatou uso operacional de computação quântica em finanças. Cerca de 55% das autoridades criaram grupos de trabalho e 25% têm equipes dedicadas. O texto diz que o risco de capturar agora para decifrar depois já pode estar em curso, aponta migração pós-quântica e agilidade criptográfica como medidas centrais, pede que reguladores não esperem o computador capaz de quebrar RSA e alerta para 'quantum washing'. Quântica vira prioridade da IOSCO em 2027.",
+  "n": "Relatório sem força vinculante, sem prazo, sem marco intermediário e sem recomendação numerada; cabe a cada regulador nacional transformar o texto em norma, e Banco Central e CVM seguem sem regra. A amostra é pequena (20 autoridades, até 13 empresas) e a maior parte dos percentuais está em gráficos. A ideia de capacidade relevante em cinco anos é de participantes da indústria, não da IOSCO.",
+  "tags": [
+   "crypto",
+   "money"
+  ],
+  "s": "IOSCO",
+  "u": "https://www.iosco.org/library/pubdocs/pdf/IOSCOPD833.pdf"
+ },
+ {
+  "d": "19 nov 2026",
+  "y": "2026",
+  "t": "Google publica na Science testes de contextualidade em até 105 qubits do Willow, acima dos limites clássicos",
+  "w": "Google Quantum AI rodou quatro jogos em que estratégias clássicas têm teto conhecido. No quadrado mágico de Mermin-Peres (4 qubits), venceu 98,30% de 900 mil rodadas, contra limite clássico de 88,89%. Na desigualdade de Kochen-Specker-Bell mediu 5,618 com 540 medições sequenciais, contra teto clássico de 4,0 e máximo quântico de 6,0. No jogo de paridade GHZ superou o clássico até 71 qubits, com emaranhamento genuíno em 45. Na função linear oculta 2D, circuitos de 4 a 6 camadas em 9 a 105 qubits acertaram acima de 50%, onde circuitos clássicos precisam de profundidade logarítmica. Os testes servem como benchmark sensível a erros coerentes de controle que circuitos aleatórios não detectam.",
+  "n": "Os circuitos são de Clifford e podem ser simulados classicamente com ferramentas como Stim: a separação vale só em tarefas com recursos limitados e não configura vantagem computacional geral. O resultado de 98,3% usa 4 qubits; em 105 qubits o acerto fica apenas acima de 50%. A ligação entre contextualidade e poder de algoritmos é hipótese teórica, não demonstrada aqui.",
+  "tags": [
+   "hw",
+   "adv"
+  ],
+  "s": "Google Quantum AI / Science",
+  "u": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/putting-one-of-quantum-mechanics-deepest-features-to-test-at-scale/"
+ },
+ {
+  "d": "18 nov 2026",
+  "y": "2026",
+  "t": "NIST demonstra na Nature verificação quântica de posição: fótons emaranhados provam onde alguém está, a 195 metros",
+  "w": "Duas estações verificadoras separadas por 195 metros, em Boulder, confirmam a posição de um 'provador' entre elas: uma envia um fóton emaranhado, ambas enviam bits aleatórios sincronizados, e o provador precisa medir e responder dentro do tempo que a velocidade da luz permite. Um teste de Bell sem brechas, com detectores supercondutores de eficiência quase total, faz um cúmplice remoto ou um aparelho adulterado falhar. Foram 250 mil rodadas por segundo, 30 a 60 milhões por verificação (2 a 4 minutos) e 335 verificações, quase todas aprovadas. A região de confiança ficou 4,53 vezes menor que o mínimo clássico. Usos visados: autorizar transferências bancárias e acesso a infraestrutura crítica.",
+  "n": "Prova de princípio em um corredor de laboratório, com fibra de baixa perda e um só provador. O próprio NIST estima mais de uma década para uso comercial, que depende de redes quânticas com repetidores em escala metropolitana. Cada verificação leva minutos (meta: 1 segundo). Segundo o comentário na Nature, atacantes com grandes estados emaranhados poderiam, em teoria, burlar o protocolo.",
+  "tags": [
+   "crypto",
+   "hw"
+  ],
+  "s": "NIST / Nature",
+  "u": "https://www.nist.gov/news-events/news/2026/11/quantum-physics-can-verify-persons-location-nist-researchers-show"
+ },
+ {
+  "d": "18 nov 2026",
+  "y": "2026",
+  "t": "QuEra e Berkeley Lab publicam na Nature dinâmica quântica em até 180 átomos no Aquila, checada no Perlmutter",
+  "w": "O estudo, com Harvard e Boston University, usou o Aquila, computador analógico de átomos neutros acessado pela Amazon Braket, em cadeias de até 52 átomos e redes 2D de até 180. Após ligar o laser, os átomos evoluem por alguns microssegundos e são medidos. Três achados: estados intermediários que duram muito mais que o esperado (pré-termalização), ruptura desses padrões em pontos previsíveis (fusão ressonante) e uma transição de fase dinâmica de primeira ordem em 2D sem equivalente em equilíbrio. O NERSC rodou cálculos exatos no Perlmutter para até 20 átomos e os usou para desenhar e conferir os experimentos. É ciência revisada por pares feita em máquina comercial disponível desde 2022.",
+  "n": "A validação clássica exata só alcança 20 átomos; em 180 o resultado se apoia em escalonamento de tamanho finito. É física fundamental, sem aplicação de negócio direta, e o Aquila é analógico, limitado a uma classe de problemas. Comunicado e cobertura vêm do fornecedor, sem comentário independente. A data exata da publicação na Nature não consta no release.",
+  "tags": [
+   "hw"
+  ],
+  "s": "QuEra / NERSC, Nature",
+  "u": "https://www.nature.com/articles/s41586-026-11225-9"
+ },
+ {
+  "d": "18 nov 2026",
+  "y": "2026",
+  "t": "Alice & Bob dobra a meta para 2030: 200 qubits lógicos com 3.600 qubits de gato em nove criostatos ligados",
+  "w": "O roteiro da empresa francesa (€180 milhões captados) troca o chip único por módulos ligados a temperatura criogênica por cabos supercondutores. Marcos: Helium (2026), protótipo de qubit lógico com 12 a 18 qubits físicos; Lithium (2027), 4 lógicos em 48; Beryllium (2028), 6 lógicos em 400, portas universais e erro lógico de 10⁻⁵; Carbon (2030), 200 lógicos em 3.600, 9 criostatos, 350 m², erro de 10⁻⁷ e 18 qubits físicos por lógico com códigos LDPC mais repetição; Oxygen (2032), 1.024 lógicos em 40 mil, primeiro Shor; Neon (2034), 2.048 lógicos em 89.600, para testar RSA-2048. A empresa diz ter operado três QPUs no programa PROQCIMA e demonstrado cada bloco de um qubit lógico.",
+  "n": "Só o Helium existe; tudo de 2027 em diante é plano, e a meta anterior foi dobrada sem resultado novo de hardware divulgado e sem citar o número antigo. Nenhuma taxa de erro medida nem demonstração de ligação entre criostatos acompanha o anúncio. A página do roteiro avisa 'versão completa em breve'. A estimativa de 40 vezes menos qubits para RSA-2048 é da própria empresa.",
+  "tags": [
+   "hw"
+  ],
+  "s": "Alice & Bob",
+  "u": "https://alice-bob.com/newsroom/alice-bob-accelerates-roadmap/"
+ },
+ {
+  "d": "16 nov 2026",
+  "y": "2026",
+  "t": "NVIDIA, IBM e Fermilab anunciam plataforma de codesign; decodificador da NVIDIA fica até 13.000 vezes mais rápido",
+  "w": "Anunciado no SC26: sistemas NVIDIA DGX B200 ficarão ao lado de computadores IBM, incluindo o Nighthawk (120 qubits, até 7.500 operações de dois qubits, 100 mil amostras por segundo), com o centro SQMS do Fermilab fornecendo cavidades supercondutoras ultracoerentes, memórias quânticas e interconexões. Objetivo: testar códigos de correção, decodificadores e aplicações de física de altas energias e estudar como o lado clássico escala com vários processadores ligados. À parte, a NVIDIA liberou na biblioteca CUDA-Q QEC 0.9.0 o algoritmo TCBP-JOBS, que segundo ela acelera em até 13.000 vezes a pesquisa de correção de erros, cortando de 12 semanas para 45 minutos a avaliação de novos códigos.",
+  "n": "A plataforma é intenção ('pretendem lançar', 'proposta'), sem local, data, orçamento ou marcos. O ganho de 13.000 vezes é afirmação da NVIDIA, sem base de comparação, código ou hardware declarados; 12 semanas para 45 minutos equivale a cerca de 2.700 vezes, não a 13.000. Nenhum resultado de correção de erros em hardware acompanha o anúncio.",
+  "tags": [
+   "hw"
+  ],
+  "s": "NVIDIA / IBM / Fermilab",
+  "u": "https://nvidianews.nvidia.com/news/nvidia-announces-collaboration-with-ibm-and-fermi-national-accelerator-laboratory-to-launch-quantum-classical-codesign-platform-plus-error-correction-breakthrough-to-advance-practical-quantum-computing"
+ },
+ {
+  "d": "16 nov 2026",
+  "y": "2026",
+  "t": "IBM e AMD abrem o Pelagos, decodificador em GPU para códigos qLDPC, com escala quase linear em 8 GPUs",
+  "w": "O Pelagos é um arcabouço de código aberto (Apache 2.0, pacote pelagos-decoder no PyPI) escrito em Triton que roda o decodificador Relay-BP em GPUs AMD e NVIDIA para simular correção de erros em códigos qLDPC como os 'gross codes' do roteiro da IBM. Uma GPU já rendia até 97 vezes um núcleo de CPU. No novo artigo (arXiv 2611.16285), oito GPUs MI355X decodificam 3.845 rodadas por segundo do código [[144,12,12]] com 12 ciclos ruidosos (6,23 vezes uma GPU); no código [[288,12,18]] com 18 ciclos, a decodificação escala 7,58 vezes em MI300X e 7,45 vezes no Lux, de Oak Ridge. Avaliar um decodificador exige bilhões de amostras para chegar a erros lógicos de 10⁻¹², e é esse custo que cai.",
+  "n": "É ferramenta de simulação para pesquisa; não há decodificação em tempo real nem resultado em hardware quântico, e nada muda na taxa de erro das máquinas. Os ganhos de cerca de 7 vezes são em relação a uma GPU, não a CPUs, e valem para dois códigos a p=0,003. Os números vêm da IBM e de cobertura especializada, sem avaliação independente. Suporte a NVIDIA e Intel é declarado, sem resultados.",
+  "tags": [
+   "hw"
+  ],
+  "s": "IBM / AMD",
+  "u": "https://newsroom.ibm.com/blog-pelagos-accelerates-quantum-error-correction-decoding-at-scale"
+ },
+ {
   "d": "15 nov 2026",
   "y": "2026",
   "t": "Benchmark em nove processadores na nuvem: o maior estado GHZ certificado tem 27 qubits em chips de 120 a 156",
