@@ -1,5 +1,11 @@
 [
  {
+  "date": "30/11/2026",
+  "title": "Notícias da semana",
+  "body": "8 itens acrescentados: Dois grupos chineses publicam na Nature Physics correção de erros autônoma que supera o melhor qubit físico; USTC emaranha 123 qubits de órbita em rede óptica de átomos frios e publica na Physical Review Letters; Banco da Inglaterra põe a migração pós-quântica entre as prioridades de estabilidade financeira e pede ação agora; Comissão Europeia propõe a Lei Quântica da UE e fundo de até €50 bilhões, com PQC obrigatória para o setor público; QuTech publica na Nature o primeiro qubit de paridade feito de Majoranas, com oscilações coerentes de dezenas de ns; Diraq fecha acordo definitivo de até US$ 38 milhões do CHIPS para fabricar qubits de spin de silício nos EUA; Harvard lidera projeto de US$ 12 milhões do DOE com QuEra, NVIDIA e Anthropic para correção de erros guiada por IA; Jülich e ARQUE recebem €35 milhões para um computador quântico de spin de silício de até 200 qubits até 2029",
+  "auto": true
+ },
+ {
   "date": "23/11/2026",
   "title": "Notícias da semana",
   "body": "7 itens acrescentados: IOSCO publica relatório final sobre computação quântica e pede que o setor financeiro comece já a migrar para PQC; Google publica na Science testes de contextualidade em até 105 qubits do Willow, acima dos limites clássicos; NIST demonstra na Nature verificação quântica de posição: fótons emaranhados provam onde alguém está, a 195 metros; QuEra e Berkeley Lab publicam na Nature dinâmica quântica em até 180 átomos no Aquila, checada no Perlmutter; Alice & Bob dobra a meta para 2030: 200 qubits lógicos com 3.600 qubits de gato em nove criostatos ligados; NVIDIA, IBM e Fermilab anunciam plataforma de codesign; decodificador da NVIDIA fica até 13.000 vezes mais rápido; IBM e AMD abrem o Pelagos, decodificador em GPU para códigos qLDPC, com escala quase linear em 8 GPUs",

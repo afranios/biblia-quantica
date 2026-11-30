@@ -1,5 +1,106 @@
 [
  {
+  "d": "29 nov 2026",
+  "y": "2026",
+  "t": "Dois grupos chineses publicam na Nature Physics correção de erros autônoma que supera o melhor qubit físico",
+  "w": "Dois experimentos independentes, em cavidades de micro-ondas 3D com código binomial, prolongaram a vida de um qubit lógico sem medir síndromes nem usar realimentação clássica: só pulsos de controle e dissipação projetada. O grupo da Academia Quântica Internacional de Shenzhen, SUSTech e Universidade de Fuzhou chegou a 2.031 microssegundos de vida lógica contra 1.726 do melhor qubit físico do sistema (ganho de 18%, 3,3 vezes o código sem proteção), com reset do transmon auxiliar em 190 nanossegundos. O grupo de Tsinghua, USTC e BAQIS obteve 1.627 contra 1.565 microssegundos (1,04 vez, 2,6 vezes o código sem proteção). Dispensar leitura e decodificação simplifica o hardware de correção.",
+  "n": "Um único qubit lógico em cada caso, sem portas lógicas, sem operação repetida em várias rodadas e sem comparação com códigos de superfície. Os ganhos são pequenos (4% e 18%) e a vida lógica continua na casa de 2 milissegundos. A data exata de publicação na Nature Physics não foi confirmada; os preprints são de setembro de 2025. Falta avaliação independente dos números.",
+  "tags": [
+   "hw"
+  ],
+  "s": "Nature Physics / Quantum Computing Report",
+  "u": "https://www.nature.com/articles/s41567-026-03493-z"
+ },
+ {
+  "d": "28 nov 2026",
+  "y": "2026",
+  "t": "USTC emaranha 123 qubits de órbita em rede óptica de átomos frios e publica na Physical Review Letters",
+  "w": "O grupo de Jian-Wei Pan codificou o qubit na posição de um átomo de rubídio dentro de um poço duplo, em vez do spin, e usou tunelamento seletivo por spin em super-redes de 532 e 1.064 nanômetros para gerar portas condicionais em paralelo. Resultados: fidelidade média de 99,11% em rotações de um qubit, coerência por eco de spin acima de 225 milissegundos, porta CZ com 94,8% e um estado cluster bidimensional de 123 qubits verificado por estabilizadores (0,572 a 0,584). Em cadeias de 20 qubits, confirmou emaranhamento genuíno de 7 corpos e rodou primitivas de computação por medição. É uma terceira via em átomos neutros, distinta das pinças ópticas de QuEra, Pasqal e Atom Computing.",
+  "n": "Os 123 qubits formam um estado emaranhado, não um processador programável porta a porta: as operações lógicas por medição acertaram só 77%. A porta de dois qubits (94,8%) está longe dos 99,5% já vistos em pinças ópticas. A data de publicação na PRL não foi confirmada pela fonte; o preprint é de setembro de 2025. Sem demonstração de correção de erros.",
+  "tags": [
+   "hw"
+  ],
+  "s": "USTC / Physical Review Letters",
+  "u": "https://journals.aps.org/prl/abstract/10.1103/fxpf-vzxx"
+ },
+ {
+  "d": "26 nov 2026",
+  "y": "2026",
+  "t": "Banco da Inglaterra põe a migração pós-quântica entre as prioridades de estabilidade financeira e pede ação agora",
+  "w": "A ata da reunião de 19 de novembro do Comitê de Política Financeira (FPC), publicada em 26 de novembro junto com o Relatório de Estabilidade Financeira, diz que a computação quântica pode comprometer a criptografia em uso e a segurança cibernética, e que uma transição ordenada para criptografia resistente é prioridade com implicações para decisões que as empresas precisam tomar já. O comitê cita o calendário do NCSC (metas, inventário e plano até o fim de 2028; atividades prioritárias migradas até 2031; conclusão até 2035) e espera que as firmas de maior impacto sistêmico andem à frente dele. A IA de fronteira entra no mesmo pacote como risco de ruptura correlacionada no sistema.",
+  "n": "Não é norma nem prazo novo: o FPC não fixou datas próprias e as metas de 2028, 2031 e 2035 são orientação do NCSC. Não há pesquisa com números sobre o grau de preparo dos bancos. A consulta conjunta de BoE, PRA e FCA sobre risco cibernético, de 19 de novembro, ainda é proposta. Nada se aplica diretamente ao Brasil, onde Banco Central e CVM seguem sem regra.",
+  "tags": [
+   "crypto",
+   "money"
+  ],
+  "s": "Bank of England (FPC)",
+  "u": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026"
+ },
+ {
+  "d": "25 nov 2026",
+  "y": "2026",
+  "t": "Comissão Europeia propõe a Lei Quântica da UE e fundo de até €50 bilhões, com PQC obrigatória para o setor público",
+  "w": "A proposta COM(2026) 965 é o primeiro marco legal europeu dedicado à quântica. Metas: cerca de 100 qubits lógicos por sistema em 2030 e milhares em 2035, navegação sem GNSS em 2030, redes quânticas metropolitanas de 50 km e QKD (EuroQCI) até 2031. Órgãos públicos cobertos pela NIS2 terão de comprar soluções pós-quânticas e criptoagilidade seis meses após a lei entrar em vigor, e a Comissão poderá impor marcos de migração vinculantes se países atrasarem. Compras públicas de quântica ficam restritas a fornecedores controlados na UE ou de parceiros com reciprocidade. O Fundo Soberano de Tecnologia (STEF) prevê até €50 bilhões para quântica, IA, chips e nuvem em 2028 a 2034.",
+  "n": "É proposta: precisa passar por Parlamento e Conselho, e o dinheiro depende da negociação do orçamento plurianual 2028 a 2034. Os €50 bilhões são teto para quatro áreas, sem fatia definida para quântica; a avaliação de impacto estima a necessidade quântica em €12,9 a €18,1 bilhões. As metas de qubits lógicos são objetivos, não compromissos de fornecedores. Os números vêm da cobertura especializada.",
+  "tags": [
+   "money",
+   "crypto"
+  ],
+  "s": "Comissão Europeia",
+  "u": "https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial"
+ },
+ {
+  "d": "25 nov 2026",
+  "y": "2026",
+  "t": "QuTech publica na Nature o primeiro qubit de paridade feito de Majoranas, com oscilações coerentes de dezenas de ns",
+  "w": "O grupo de Leo Kouwenhoven, em Delft, montou duas cadeias de Kitaev mínimas (dois pontos quânticos cada) em um nanofio de InSb com alumínio supercondutor, a 20 milikelvin e 150 militesla, e codificou o qubit na paridade dos quatro modos de Majorana. Ligar brevemente as cadeias gira o estado em torno de X; o acoplamento dentro da cadeia gira em Z. Com leitura de disparo único por capacitância quântica, o time viu oscilações coerentes de paridade a 113 e 118 megahertz, com decaimento em cerca de 26 nanossegundos, e mostrou o estado deslocalizado nos quatro pontos. É o primeiro controle coerente no tempo de um qubit de Majorana, após anos de disputa sobre a existência desses estados.",
+  "n": "São 'Majoranas de pobre', com proteção topológica só parcial: a coerência de dezenas de nanossegundos é milhares de vezes pior que a de um transmon. Não há portas de dois qubits, trança não abeliana nem taxa de erro medida. O próprio grupo diz que o teste decisivo é ver se a coerência melhora com cadeias de três pontos, ainda em montagem. Nenhuma relação com o roteiro da Microsoft foi declarada.",
+  "tags": [
+   "hw"
+  ],
+  "s": "QuTech / Nature",
+  "u": "https://www.nature.com/articles/s41586-026-11309-6"
+ },
+ {
+  "d": "24 nov 2026",
+  "y": "2026",
+  "t": "Diraq fecha acordo definitivo de até US$ 38 milhões do CHIPS para fabricar qubits de spin de silício nos EUA",
+  "w": "O contrato com o Escritório de P&D do CHIPS, do Departamento de Comércio, converte a carta de intenção de maio de 2026 em acordo firmado e financia fabricação, teste e infraestrutura de pesquisa nos EUA para processadores de silício compatíveis com CMOS, com foco em unidades lógicas quânticas escaláveis, novas matrizes de qubits e controle global. A empresa australiana amplia operações em Palo Alto, Chicago, Los Angeles e Albuquerque, é a única de spin de silício do pacote CHIPS e está no Estágio C do programa de benchmarking da DARPA. Roteiro declarado: 150 mil qubits físicos e até 1.000 lógicos em 2029, mais de 2 milhões de físicos e 10 mil lógicos em 2031, em quatro racks.",
+  "n": "US$ 38 milhões é teto, pago em parcelas condicionadas a marcos não divulgados, e a contrapartida da empresa não foi informada. Os números do roteiro para 2029 e 2031 são metas da própria Diraq; o maior resultado publicado da empresa até aqui é de dezenas de qubits. Nenhum dado técnico novo acompanha o anúncio.",
+  "tags": [
+   "money",
+   "hw"
+  ],
+  "s": "Diraq / Departamento de Comércio dos EUA",
+  "u": "https://www.diraq.com/newsdesk/diraq-finalizes-38m-chips-rampd-award-with-us-department-of-commerce-to-support-silicon-based-quantum-computingnbsp"
+ },
+ {
+  "d": "24 nov 2026",
+  "y": "2026",
+  "t": "Harvard lidera projeto de US$ 12 milhões do DOE com QuEra, NVIDIA e Anthropic para correção de erros guiada por IA",
+  "w": "O projeto ASQC, um dos 12 de Fase II da Genesis Mission do Departamento de Energia, reúne Harvard (liderança de Mikhail Lukin), MIT, Cornell, Los Alamos, Berkeley Lab, Sandia, QuEra, NVIDIA e Anthropic. A ideia é ajustar código, decodificador e compilador a cada aplicação (simulação quântica, materiais, química, física nuclear) em vez de tratar todo ruído igual, com decodificadores neurais, compiladores por aprendizado por reforço e validação em processadores de átomos neutros da QuEra, Harvard e MIT. O grupo cita resultados prévios: decodificadores neurais com até 17 vezes menos erro lógico e rotinas de travamento de laser escritas com o Claude que recuperaram 695 de 700 tentativas.",
+  "n": "Tudo é objetivo de projeto, sem resultado novo: nem meta numérica de redução de sobrecarga, nem duração, nem divisão do dinheiro entre as nove instituições foram divulgadas. Os números de 17 vezes e 695 de 700 são resultados anteriores relatados pelos próprios participantes. O processador tolerante a falhas Libra, da QuEra, que o projeto diz informar, é promessa para 2028.",
+  "tags": [
+   "money",
+   "hw"
+  ],
+  "s": "Harvard Gazette / DOE",
+  "u": "https://news.harvard.edu/gazette/story/2026/11/harvard-led-team-receives-12-million-in-federal-funds-to-advance-quantum-computing-with-ai/"
+ },
+ {
+  "d": "24 nov 2026",
+  "y": "2026",
+  "t": "Jülich e ARQUE recebem €35 milhões para um computador quântico de spin de silício de até 200 qubits até 2029",
+  "w": "O projeto Q-STAR.NRW financia, até o fim de 2029, a construção de um computador de spins de elétrons em silício e silício-germânio, com 90% do dinheiro do fundo federal alemão para regiões carboníferas e 10% do estado da Renânia do Norte-Vestfália. A máquina usa a arquitetura de transporte (shuttling) patenteada pela ARQUE, que desloca elétrons até zonas compartilhadas de interação e controle para reduzir a fiação, e sucede um protótipo de cinco qubits já integrado ao JUNIQ, a infraestrutura de usuários do Centro de Supercomputação de Jülich. O acesso será para pesquisadores e pequenas e médias empresas em materiais, química, fármacos e logística, com pilha híbrida quântico-HPC.",
+  "n": "Os 200 qubits são teto de projeto para 2029, e a ARQUE só demonstrou 5 qubits em operação. A meta de longo prazo de mais de dez milhões de qubits em um chip de 2 por 2 centímetros é alegação da empresa. Não há fidelidade, tempo de coerência nem cronograma intermediário divulgados, e o pacote é verba pública alemã, sem receita comercial.",
+  "tags": [
+   "money",
+   "hw"
+  ],
+  "s": "Forschungszentrum Jülich / Quantum Computing Report",
+  "u": "https://www.fz-juelich.de/en/news/archive/press-release/2026/35-million-euros-for-next-generation-scalable-quantum-computer"
+ },
+ {
   "d": "19 nov 2026",
   "y": "2026",
   "t": "IOSCO publica relatório final sobre computação quântica e pede que o setor financeiro comece já a migrar para PQC",
