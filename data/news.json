@@ -1,5 +1,105 @@
 [
  {
+  "d": "5 dez 2026",
+  "y": "2026",
+  "t": "Anthropic e OpenAI confirmam fraquezas em criptografia clássica em uso e migram os próprios sistemas até meados de 2027",
+  "w": "Em nota conjunta, as duas empresas dizem que, ao testar modelos ainda não lançados, seus pesquisadores encontraram separadamente fraquezas matemáticas em parte da criptografia que protege a internet hoje. Afirmam que os achados não afetam os padrões pós-quânticos do NIST, não são ameaça pública imediata e não têm relação com os artigos de reticulados de 30 de novembro. Os resultados foram levados ao governo dos EUA e citados no alerta da NSA de 2 de dezembro. As empresas restringiram o acesso às descobertas, reforçaram as barreiras dos modelos contra criptoanálise e vão migrar seus sistemas para PQC até o primeiro semestre de 2027, com os críticos antes.",
+  "n": "Nada foi divulgado: nem os algoritmos atingidos, nem a natureza das fraquezas, nem o método, nem os modelos envolvidos. Sem artigo, prova ou revisão independente, não dá para medir o risco real para RSA, ECC ou protocolos específicos. A única avaliação externa é a do governo dos EUA, que fala em ausência de ameaça 'imediata e generalizada', e não há previsão de publicação.",
+  "tags": [
+   "crypto"
+  ],
+  "s": "Anthropic / OpenAI",
+  "u": "https://www.anthropic.com/news/joint-statement-cryptography"
+ },
+ {
+  "d": "5 dez 2026",
+  "y": "2026",
+  "t": "Reino Unido contrata 11 empresas por mais de £140 milhões para construir e testar computadores quânticos no ProQure",
+  "w": "A Fase 1 do ProQure, programa de compras públicas lançado em março de 2026 (DSIT, UKRI, Innovate UK, NQCC e NPL), financia protótipos, escala de fabricação e bancadas de avaliação independente em cinco tecnologias. Valores informados: Aegiq £14 milhões (fotônica), IQM cerca de £14 milhões (supercondutores), Rigetti até £8,5 milhões (108 qubits), IonQ £12,9 milhões (íons presos, 256 qubits no NQCC), Diraq e Quantum Motion £14 milhões cada (spin de silício). ORCA, OQC, Quantinuum, Infleqtion e planqc também entraram. Contratos de dois anos; o desempenho define a Fase 2, de até £75 milhões por empresa, dentro de um roteiro de £1 a £2 bilhões para máquinas tolerantes a falhas depois de 2030.",
+  "n": "Cinco das onze empresas não tiveram o valor divulgado, e a soma informada (cerca de £77 milhões) não fecha com os £140 milhões anunciados. Não há prazo de entrega nem métrica pública de aceitação para a Fase 1; a Fase 2 e o roteiro de bilhões dependem de orçamentos futuros. Os 256 qubits da IonQ e os 108 da Rigetti são metas de contrato, não máquinas existentes.",
+  "tags": [
+   "money",
+   "hw"
+  ],
+  "s": "Governo do Reino Unido (DSIT) / Quantum Computing Report",
+  "u": "https://www.gov.uk/government/news/britains-quantum-pioneers-backed-to-kickstart-new-era-of-reindustrialisation"
+ },
+ {
+  "d": "3 dez 2026",
+  "y": "2026",
+  "t": "NIST reafirma a segurança dos padrões pós-quânticos e anuncia cronograma mais agressivo para depreciar RSA e ECC",
+  "w": "Em nota oficial, o NIST diz que avaliou os resultados relatados pela Anthropic e os relatos da NSA e que 'segue confiante' na segurança de ML-KEM, ML-DSA e SLH-DSA (FIPS 203, 204 e 205). Ao mesmo tempo, pede que as organizações acelerem a transição já planejada para PQC, começando por sistemas críticos e de alto risco, e diz que vai publicar 'em breve' um cronograma de depreciação revisado e mais agressivo para os algoritmos vulneráveis a computadores quânticos. O cronograma em vigor, do IR 8547 de 27 de outubro, deprecia RSA, Diffie-Hellman, ECDH e ECDSA depois de 2030 e os proíbe depois de 2035. Para quem planeja o orçamento de 2027, as datas de referência tendem a encurtar.",
+  "n": "A nota não traz as novas datas nem diz quando o documento sai; até lá, o IR 8547 continua valendo. O NIST não descreve a pesquisa que avaliou nem os critérios usados para reafirmar a confiança nos padrões. Nenhum órgão brasileiro (ITI, Banco Central, CVM, GSI) se manifestou, e as regras do NIST valem formalmente só para o governo federal dos EUA.",
+  "tags": [
+   "crypto"
+  ],
+  "s": "NIST",
+  "u": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security"
+ },
+ {
+  "d": "2 dez 2026",
+  "y": "2026",
+  "t": "NSA manda acelerar 'imediatamente' a migração pós-quântica após empresas de IA relatarem descobertas em criptografia",
+  "w": "O alerta PP-26-4956, para sistemas de segurança nacional dos EUA, cita descobertas recém-divulgadas que afetam criptografia em uso. Seis ações imediatas: inventário de algoritmos em TLS, IPsec, SSH, PKI e assinatura de código; TLS 1.3 com troca de chaves pós-quântica ou híbrida; certificadoras e raízes de confiança com PQC; reemissão de certificados e reassinatura de firmware; desligar padrões legados; isolar o que não pode ser atualizado. Marcos do CNSA 2.0: compras novas conformes desde 1º de janeiro de 2027 e equipamentos fora do padrão retirados até o fim de 2030. ONCD, NSA e CISA negaram ameaça 'imediata e generalizada'; oito big techs apoiaram.",
+  "n": "Nem a NSA nem a nota conjunta dizem que algoritmos ou protocolos foram afetados, nem o que foi descoberto. O alerta vale formalmente para sistemas de segurança nacional dos EUA; para empresas e governos de outros países é referência, não obrigação. A NSA mantém a recomendação contra QKD. As datas de 2027 e 2030 já existiam no CNSA 2.0; o que mudou foi o tom, não o calendário.",
+  "tags": [
+   "crypto",
+   "money"
+  ],
+  "s": "NSA / CISA / ONCD",
+  "u": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+ },
+ {
+  "d": "2 dez 2026",
+  "y": "2026",
+  "t": "IBM publica roteiro em três ondas para migrar a própria empresa e os clientes para criptografia pós-quântica até 2029",
+  "w": "O CISO da IBM, Koos Lodewijkx, detalhou o plano que a empresa aplica em si mesma e oferece aos clientes, com meta de 2029, antes dos marcos de 2030 e 2031 do CNSA 2.0. Onda 1, dados em trânsito (2027): troca de chaves pós-quântica em TLS, IPsec e SSH, depois mensageria, bancos de dados e transações. Onda 2, dados em repouso (até 2028): AES-256 e proteção de chaves em armazenamento e backups. Onda 3, confiança e identidade (2028 a 2029): autenticação, PKI e assinaturas pós-quânticas. Na própria IBM, a varredura cobriu 47 milhões de linhas de código em 5.815 repositórios e apontou 3.900 pontos de correção. Recomendação: híbrido (ML-KEM e ML-DSA com curvas elípticas) e inventário criptográfico.",
+  "n": "É um plano de fornecedor que também vende os produtos citados (z17, LinuxONE 5, Power11, HSMs, Quantum Safe). Não há resultado de migração concluída, custo, nem percentual dos 3.900 pontos já corrigidos. As datas são compromissos internos da IBM, sem auditoria externa, e a ordem em três ondas pode não servir a quem tem o maior risco em assinaturas e firmware, não em dados em trânsito.",
+  "tags": [
+   "crypto",
+   "biz"
+  ],
+  "s": "IBM / Quantum Computing Report",
+  "u": "https://newsroom.ibm.com/blog-ibm-advances-post-quantum-protections-for-clients"
+ },
+ {
+  "d": "1 dez 2026",
+  "y": "2026",
+  "t": "Quandela levanta €130 milhões para computação quântica fotônica tolerante a falhas; total captado chega a €200 milhões",
+  "w": "A francesa Quandela, criada em 2017 a partir do C2N (CNRS e Universidade Paris-Saclay), anunciou rodada liderada pelos novos investidores ALC Capital, Firgun Ventures, Equans, Habert Dassault Finance, King William Street e 574 Invest, com participação dos atuais. O dinheiro vai para a tecnologia, ampliação da fabricação, operação internacional e implantação comercial, com foco em química, cibersegurança, energia e finanças. A empresa diz operar cinco processadores quânticos, participa do programa francês PROQCIMA e da Quantum Benchmarking Initiative da DARPA, e usa fótons como qubits. Com Pasqal e Alice & Bob, são três francesas com mais de €100 milhões captados.",
+  "n": "Avaliação da empresa, nome da rodada e divisão entre investidores não foram divulgados. Não há marco técnico novo: nenhum número de qubits, fidelidade ou taxa de erro acompanha o anúncio, e o roteiro para tolerância a falhas não tem datas públicas. Em que estágio da iniciativa da DARPA a empresa está não foi informado.",
+  "tags": [
+   "money",
+   "hw"
+  ],
+  "s": "Quandela / Tech.eu",
+  "u": "https://www.quandela.com/about-us/newsroom/quandela-raises-130m-fault-tolerant-quantum-computing/"
+ },
+ {
+  "d": "1 dez 2026",
+  "y": "2026",
+  "t": "Alice & Bob decodifica correção de erros em GPU abaixo de 1 microssegundo por rodada, em fluxo contínuo de 1.000 ciclos",
+  "w": "A empresa francesa estendeu a prova de conceito de outubro: um controlador OPX1000 da Quantum Machines enviou 1.000 rodadas seguidas de síndromes por NVIDIA NVQLink a uma GPU RTX 4000 Ada, que decodificou códigos LDPC-cat em tempo real dentro do orçamento de cerca de 1 microssegundo por ciclo dos qubits supercondutores. Latência por rodada: 0,38 µs para 20 qubits de dados e 10 lógicos (distância 5), 0,57 µs para 55 e 22 lógicos (distância 9) e 0,78 µs para 78 e 26 lógicos (distância 12); com janela de antecipação, até 0,96 µs. A ida e volta do NVQLink caiu de 7,8 para 2,7 µs. Com antecipação, o erro lógico chegou a 3,4×10⁻⁸ por qubit lógico por rodada, 9 vezes melhor.",
+  "n": "As síndromes não vieram de qubits de gato reais: ligar o hardware vivo está listado como próximo passo, e a fonte não diz se os erros foram simulados ou injetados. Não há artigo no arXiv nem revisão independente, só o blog da empresa. Os resultados valem para erro de inversão de fase de 10⁻³ e buffer de 1.000 rodadas, e portas não-Clifford ainda não foram tratadas.",
+  "tags": [
+   "hw"
+  ],
+  "s": "Alice & Bob / Quantum Computing Report",
+  "u": "https://alice-bob.com/blog/gpu-decoding-ldpc-cat-codes-nvidia-nvqlink/"
+ },
+ {
+  "d": "30 nov 2026",
+  "y": "2026",
+  "t": "Anthropic publica algoritmo quântico encontrado pelo Claude contra reticulados; ML-KEM e ML-DSA continuam seguros",
+  "w": "Quatro artigos, com provas formais em Lean 4 (132 teoremas principais), descrevem um algoritmo quântico quase-polinomial para Module-LWE, Module-SIS e NTRU, os problemas por trás de ML-KEM e ML-DSA, com vantagem que só aparece em dimensões de anel muito maiores que as usadas. A Anthropic diz que um modelo Claude interno achou os resultados, que a tentativa de virar ataque real falhou e que ML-KEM e ML-DSA seguem entre os esquemas mais robustos. Um grupo de 21 criptógrafos estima custo acima de 2¹⁰⁰⁰ operações contra ML-KEM-512 e ML-DSA-44; a Cloudflare, com 73% do tráfego já pós-quântico, antecipou de 2029 para 2027 sua migração total.",
+  "n": "Nenhum artigo passou por revisão por pares; a validação é o código em Lean e a leitura dos especialistas consultados. O resultado reduz um pouco a confiança de longo prazo em reticulados estruturados, daí a recomendação de híbridos, parâmetros maiores e alternativas como HQC. Damien Stehlé (PQShield) chamou as consultas prévias de caóticas, e parte da imprensa tratou o achado como quebra real.",
+  "tags": [
+   "crypto"
+  ],
+  "s": "Anthropic (repositório formal-math) / Cloudflare",
+  "u": "https://github.com/anthropics/formal-math/tree/main/lattices"
+ },
+ {
   "d": "29 nov 2026",
   "y": "2026",
   "t": "Dois grupos chineses publicam na Nature Physics correção de erros autônoma que supera o melhor qubit físico",

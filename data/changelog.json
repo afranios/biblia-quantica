@@ -1,5 +1,11 @@
 [
  {
+  "date": "07/12/2026",
+  "title": "Notícias da semana",
+  "body": "8 itens acrescentados: Anthropic e OpenAI confirmam fraquezas em criptografia clássica em uso e migram os próprios sistemas até meados de 2027; Reino Unido contrata 11 empresas por mais de £140 milhões para construir e testar computadores quânticos no ProQure; NIST reafirma a segurança dos padrões pós-quânticos e anuncia cronograma mais agressivo para depreciar RSA e ECC; NSA manda acelerar 'imediatamente' a migração pós-quântica após empresas de IA relatarem descobertas em criptografia; IBM publica roteiro em três ondas para migrar a própria empresa e os clientes para criptografia pós-quântica até 2029; Quandela levanta €130 milhões para computação quântica fotônica tolerante a falhas; total captado chega a €200 milhões; Alice & Bob decodifica correção de erros em GPU abaixo de 1 microssegundo por rodada, em fluxo contínuo de 1.000 ciclos; Anthropic publica algoritmo quântico encontrado pelo Claude contra reticulados; ML-KEM e ML-DSA continuam seguros",
+  "auto": true
+ },
+ {
   "date": "30/11/2026",
   "title": "Notícias da semana",
   "body": "8 itens acrescentados: Dois grupos chineses publicam na Nature Physics correção de erros autônoma que supera o melhor qubit físico; USTC emaranha 123 qubits de órbita em rede óptica de átomos frios e publica na Physical Review Letters; Banco da Inglaterra põe a migração pós-quântica entre as prioridades de estabilidade financeira e pede ação agora; Comissão Europeia propõe a Lei Quântica da UE e fundo de até €50 bilhões, com PQC obrigatória para o setor público; QuTech publica na Nature o primeiro qubit de paridade feito de Majoranas, com oscilações coerentes de dezenas de ns; Diraq fecha acordo definitivo de até US$ 38 milhões do CHIPS para fabricar qubits de spin de silício nos EUA; Harvard lidera projeto de US$ 12 milhões do DOE com QuEra, NVIDIA e Anthropic para correção de erros guiada por IA; Jülich e ARQUE recebem €35 milhões para um computador quântico de spin de silício de até 200 qubits até 2029",
