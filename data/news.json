@@ -1,5 +1,109 @@
 [
  {
+  "d": "11 dez 2026",
+  "y": "2026",
+  "t": "EUA exigem licença mundial para exportar refrigeração criogênica, software e lasers de computadores quânticos",
+  "w": "A regra interina do BIS (Comércio dos EUA), assinada em 11 de dezembro e em vigor em 15 de dezembro, cria quatro códigos de controle (3A004, 3D007, 3D008, 3E005) e exige licença para qualquer destino, com análise caso a caso. Itens: refrigeração de hélio em ciclo fechado com 1.500 W ou mais a 4,5 K; software de projeto (ECAD) para chips CMOS que operam a 4,5 K ou menos; cavidades ópticas ultraestáveis, espelhos com perda abaixo de 30 ppm, lasers com largura de linha abaixo de 10 kHz e substratos com rugosidade de até 1 angstrom; software e tecnologia de entrega de energia pelo verso do chip. Só valem as exceções GOV (governo dos EUA) e STA (grupo A:5, sem o Brasil). Comentários por 60 dias.",
+  "n": "A regra atinge equipamento de grande porte, acima do que um laboratório típico usa, e o BIS diz que só máquinas com milhões de qubits ameaçam criptografia; o efeito prático sobre compras brasileiras de criostatos menores e serviços em nuvem não está definido. É regra interina, sujeita a revisão após os comentários, e o texto ainda não saiu no Federal Register.",
+  "tags": [
+   "money",
+   "hw"
+  ],
+  "s": "BIS / Federal Register",
+  "u": "https://public-inspection.federalregister.gov/2026-25447.pdf"
+ },
+ {
+  "d": "10 dez 2026",
+  "y": "2026",
+  "t": "JPMorganChase e Infleqtion rodam 30 qubits lógicos em 80 átomos neutros em problema de agrupamento de hipotecas",
+  "w": "Preprint no arXiv (9 de dezembro) e apresentação na Q2B em Chicago: no processador Sqale, da Infleqtion, 30 qubits lógicos codificados em 80 qubits físicos executaram circuitos IQP com portas de emaranhamento no lugar e uma única reconfiguração da matriz de átomos. Em um estado de hipergrafo de 30 qubits lógicos, descartar as amostras com erro detectado aumentou 2.262 vezes a fração de resultados corretos, com fidelidade estimada de 20,5% no benchmark de entropia cruzada. No caso de uso, um modelo QUBO para agrupar 9 hipotecas em 3 pools com restrições de saldo chegou a 89,7% do valor máximo; as amostras válidas subiram de 13 para 22 em 9.105 com detecção de erros.",
+  "n": "Os autores dizem que não há vantagem quântica nessa escala: o problema de 9 hipotecas foi resolvido de forma exata em computador clássico para servir de comparação, e os empréstimos são sintéticos. A fidelidade de 20,5% e só 22 amostras válidas em 9.105 mostram o custo do pós-processamento. Preprint sem revisão por pares; a meta de 100 qubits lógicos em 2028 é promessa da empresa.",
+  "tags": [
+   "hw",
+   "biz"
+  ],
+  "s": "Infleqtion / arXiv",
+  "u": "https://arxiv.org/abs/2612.14493"
+ },
+ {
+  "d": "9 dez 2026",
+  "y": "2026",
+  "t": "Google vende ao MIT seu primeiro computador quântico comercial instalado fora da empresa, com entrega em 2027",
+  "w": "Em acordo plurianual, o MIT compra acesso dedicado a um sistema do Google Quantum AI que será construído, instalado, operado e mantido pelo Google no novo Quantum Systems Laboratory, em Cambridge, Massachusetts. A instalação começa em 2027 e o laboratório deve abrir em 2028. A máquina usará o processador supercondutor mais recente disponível, com atualização para gerações futuras, e rodará a pilha completa do Google com ferramentas de código aberto. Prioridades: simulação de física quântica, correção de erros e algoritmos, e formação de pessoas, com acesso a pesquisadores da região de Boston. É a primeira vez que o Google entrega hardware quântico a um cliente.",
+  "n": "Número de qubits, nome do chip, valor do contrato, duração exata e critérios de elegibilidade não foram divulgados; a máquina só deve operar em 2028. É um único cliente acadêmico, não um programa comercial aberto, e o Google não informou se pretende vender outros sistemas. Até lá, o acesso ao Willow continua restrito à própria empresa e a parceiros.",
+  "tags": [
+   "hw",
+   "biz"
+  ],
+  "s": "Google Quantum AI",
+  "u": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/"
+ },
+ {
+  "d": "9 dez 2026",
+  "y": "2026",
+  "t": "PsiQuantum estende por três anos a produção de chips fotônicos na GlobalFoundries, com US$ 360 milhões até 2029",
+  "w": "A parceria iniciada em 2019 foi ampliada por mais três anos. A PsiQuantum prevê investir cerca de US$ 360 milhões até o fim de 2029 em desenvolvimento e fabricação na fábrica da GlobalFoundries em Malta, no estado de Nova York, onde concentra desde 2022 a produção de wafers fotônicos de 300 mm. Até agora foram milhares de wafers e centenas de milhares de chips, incluindo o conjunto Omega, de 2025; o novo acordo prevê milhares de wafers adicionais e milhões de chips, com circuitos fotônicos e eletrônicos para os sistemas de teste em Milpitas (Califórnia) e Chicago e para a máquina de escala útil em Queensland, na Austrália. Titanato de bário entra entre os novos materiais.",
+  "n": "Os US$ 360 milhões são gasto projetado pela PsiQuantum, não valor de contrato nem receita da GlobalFoundries, que falou só em acordo de nove dígitos. Não há prazo para a máquina de Queensland nem cronograma para os volumes de wafers. Volume de chips não é medida de desempenho: a empresa ainda não publicou um processador fotônico operando com correção de erros.",
+  "tags": [
+   "money",
+   "hw"
+  ],
+  "s": "PsiQuantum / The Quantum Insider",
+  "u": "https://thequantuminsider.com/2026/12/09/psiquantum-globalfoundries-extend-silicon-photonics-partnership/"
+ },
+ {
+  "d": "8 dez 2026",
+  "y": "2026",
+  "t": "NSF lança prêmio de US$ 33 milhões para algoritmos quânticos que superem o clássico em energia, biotecnologia e finanças",
+  "w": "O Quantum+X Grand Research Challenge, da National Science Foundation dos EUA, é uma competição de três anos em três fases, com oito parceiros da indústria que definem os problemas e ajudam a julgar: AbbVie e Moderna (biotecnologia), bp e SLB (energia), Citi, JPMorganChase, Mastercard e Visa (finanças e pagamentos). Fase 1: até 40 equipes com US$ 50 mil cada. Fase 2: até 30 equipes com US$ 200 mil e depois até 20 com US$ 500 mil. Fase 3: US$ 15 milhões, com primeiro lugar de US$ 5 milhões. Inscrições abertas em 8 de dezembro; a Fase 1 fecha em abril de 2027. O critério central é comparação rigorosa com a melhor alternativa clássica; a Fase 3 exige impacto econômico ou científico demonstrado.",
+  "n": "Nenhum resultado existe ainda: é edital. A elegibilidade é para pesquisadores, startups e empresas dos EUA, o que deixa grupos brasileiros de fora, salvo em parceria. Os parceiros não recebem dinheiro, mas definem os problemas, o que orienta a competição para os interesses deles. Não há garantia de que algum algoritmo supere o clássico em três anos.",
+  "tags": [
+   "money",
+   "adv"
+  ],
+  "s": "NSF",
+  "u": "https://www.nsf.gov/news/nsf-launches-quantumx-grand-research-challenge-33m-national"
+ },
+ {
+  "d": "8 dez 2026",
+  "y": "2026",
+  "t": "BlueQubit e RIKEN medem 'efeito borboleta' em 64 qubits do Helios e alegam vantagem quântica heurística",
+  "w": "O preprint 'Heuristic Quantum Advantage from the Butterfly Effect' descreve correlatores fora de ordem temporal (OTOCs) em circuitos que conservam carga, rodados em 64 dos 98 qubits de íons presos do Helios, da Quantinuum. A conservação de carga mantém o sinal alto, com cerca de 1.000 vezes menos repetições que em circuitos sem essa simetria: 600 a 1.800 medições por ponto, em 17 a 51 minutos de máquina. O custo clássico estimado para caminhos de Pauli e redes tensoriais sobe de 2⁹⁷ operações no ciclo 12 para 2²³⁹ no ciclo 14 com carga 20; com carga 50, os autores dizem que as medições do Helios ultrapassam esses métodos. Um circuito de 34 qubits foi validado por simulação exata.",
+  "n": "A vantagem é chamada de 'heurística' pelos próprios autores: não há prova de que métodos clássicos melhores não existam, e a mitigação de erros foi calibrada em setores do mesmo circuito com solução exata. O cálculo não tem aplicação prática demonstrada; usos em RMN e materiais são possibilidades. Preprint sem revisão por pares, com empresa interessada entre os autores.",
+  "tags": [
+   "adv"
+  ],
+  "s": "BlueQubit / RIKEN / arXiv",
+  "u": "https://arxiv.org/abs/2612.10163"
+ },
+ {
+  "d": "8 dez 2026",
+  "y": "2026",
+  "t": "Quobly amplia Série A para €140 milhões com €25 milhões do fundo de defesa francês e promete 100 qubits em 2027",
+  "w": "A extensão fecha a rodada iniciada em junho de 2026, com ISALT, ALC Capital e o Fundo de Inovação de Defesa (FID) da França como novos investidores; Bpifrance, SEALSQ e STMicroelectronics seguem como colíderes. A empresa de Grenoble fabrica processadores de spin de silício na linha de 300 mm da STMicroelectronics em Crolles e, em setembro, relatou leitura, portas de um e de dois qubits no mesmo chip. Roteiro: 100 qubits físicos em 2027, 100 lógicos em 2029 e 1.000 lógicos em 2032. O Alloy Pioneer entra em teste na nuvem da OVHcloud no fim de dezembro, com oferta pública no primeiro trimestre de 2027. Há um pedido firme de uma máquina, de cliente não nomeado.",
+  "n": "Comunicado da empresa, sem validação externa: fidelidades, taxas de erro e número de qubits do chip atual não foram informados, e o pedido firme não tem cliente nem valor. Os marcos de 2027, 2029 e 2032 são metas; o salto de 100 físicos para 100 lógicos em dois anos exigiria avanços de correção de erros que ninguém demonstrou em spin de silício.",
+  "tags": [
+   "money",
+   "hw"
+  ],
+  "s": "Quobly / The Quantum Insider",
+  "u": "https://thequantuminsider.com/2026/12/08/quobly-raises-additional-e25-million-expands-series-a-to-e140-million-152-million/"
+ },
+ {
+  "d": "7 dez 2026",
+  "y": "2026",
+  "t": "Bradesco e USP concluem solução de criptografia pós-quântica e a levam para o segmento de empresas",
+  "w": "O banco anunciou, dentro do programa Quantum Safe, uma solução desenvolvida com a Universidade de São Paulo para proteger credenciais de autenticação, senhas, códigos de verificação e dados pessoais e financeiros nas comunicações digitais. Usa algoritmos padronizados pelo NIST em modo híbrido, combinando mecanismos tradicionais e pós-quânticos, e foi testada em Java, Android, iOS e Web, com simulações em larga escala de segurança, desempenho, consumo de recursos e compatibilidade. A adoção começa no Bradesco Empresas e Negócios, que atende de MEIs a grandes empresas. É o primeiro grande banco brasileiro a declarar PQC em uso com clientes, enquanto Banco Central e CVM ainda não têm norma.",
+  "n": "O banco não nomeou os algoritmos (ML-KEM, ML-DSA), a unidade da USP, o protocolo protegido nem números de desempenho, usuários ou data de conclusão da implantação. Não há auditoria ou certificação externa divulgada. Proteger a comunicação não cobre assinaturas, PKI e dados em repouso, que seguem em criptografia clássica.",
+  "tags": [
+   "crypto",
+   "br",
+   "biz"
+  ],
+  "s": "Bradesco / Convergência Digital",
+  "u": "https://convergenciadigital.com.br/inovacao/bradesco-e-usp-desenvolvem-solucao-de-criptografia-pos-quantica/"
+ },
+ {
   "d": "5 dez 2026",
   "y": "2026",
   "t": "Anthropic e OpenAI confirmam fraquezas em criptografia clássica em uso e migram os próprios sistemas até meados de 2027",

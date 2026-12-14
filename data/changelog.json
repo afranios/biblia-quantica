@@ -1,5 +1,11 @@
 [
  {
+  "date": "14/12/2026",
+  "title": "Notícias da semana",
+  "body": "8 itens acrescentados: EUA exigem licença mundial para exportar refrigeração criogênica, software e lasers de computadores quânticos; JPMorganChase e Infleqtion rodam 30 qubits lógicos em 80 átomos neutros em problema de agrupamento de hipotecas; Google vende ao MIT seu primeiro computador quântico comercial instalado fora da empresa, com entrega em 2027; PsiQuantum estende por três anos a produção de chips fotônicos na GlobalFoundries, com US$ 360 milhões até 2029; NSF lança prêmio de US$ 33 milhões para algoritmos quânticos que superem o clássico em energia, biotecnologia e finanças; BlueQubit e RIKEN medem 'efeito borboleta' em 64 qubits do Helios e alegam vantagem quântica heurística; Quobly amplia Série A para €140 milhões com €25 milhões do fundo de defesa francês e promete 100 qubits em 2027; Bradesco e USP concluem solução de criptografia pós-quântica e a levam para o segmento de empresas",
+  "auto": true
+ },
+ {
   "date": "07/12/2026",
   "title": "Notícias da semana",
   "body": "8 itens acrescentados: Anthropic e OpenAI confirmam fraquezas em criptografia clássica em uso e migram os próprios sistemas até meados de 2027; Reino Unido contrata 11 empresas por mais de £140 milhões para construir e testar computadores quânticos no ProQure; NIST reafirma a segurança dos padrões pós-quânticos e anuncia cronograma mais agressivo para depreciar RSA e ECC; NSA manda acelerar 'imediatamente' a migração pós-quântica após empresas de IA relatarem descobertas em criptografia; IBM publica roteiro em três ondas para migrar a própria empresa e os clientes para criptografia pós-quântica até 2029; Quandela levanta €130 milhões para computação quântica fotônica tolerante a falhas; total captado chega a €200 milhões; Alice & Bob decodifica correção de erros em GPU abaixo de 1 microssegundo por rodada, em fluxo contínuo de 1.000 ciclos; Anthropic publica algoritmo quântico encontrado pelo Claude contra reticulados; ML-KEM e ML-DSA continuam seguros",
