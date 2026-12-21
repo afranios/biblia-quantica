@@ -1,5 +1,11 @@
 [
  {
+  "date": "21/12/2026",
+  "title": "Notícias da semana",
+  "body": "8 itens acrescentados: Microsoft antecipa de 2029 para o fim de 2027 a migração pós-quântica de produtos e serviços críticos; Projeto de lei na Câmara cria marco quântico e fixa prazos de 2028, 2031 e 2035 para a migração pós-quântica; Instituto Eldorado cria AI-Quantum Factory em Campinas com computador IQM Spark e acesso a máquina de 54 qubits; Alice & Bob e Antoine Joux reduzem a 1.200 qubits lógicos a estimativa para fatorar RSA-2048 com Shor; ORCA levanta £32 milhões em Série B e recebe £11,8 milhões do ProQure para computador fotônico não linear no NQCC; D-Wave vende seu primeiro computador de portas lógicas: 17 qubits para a QuantumCT por US$ 15 milhões; Simulação em CPU com quatro threads reproduz o benchmark de 65 qubits do Quantum Echoes do Google; Google e KTH estimam que 13 computadores quânticos em rede recuperariam uma chave de Bitcoin em 21 segundos",
+  "auto": true
+ },
+ {
   "date": "14/12/2026",
   "title": "Notícias da semana",
   "body": "8 itens acrescentados: EUA exigem licença mundial para exportar refrigeração criogênica, software e lasers de computadores quânticos; JPMorganChase e Infleqtion rodam 30 qubits lógicos em 80 átomos neutros em problema de agrupamento de hipotecas; Google vende ao MIT seu primeiro computador quântico comercial instalado fora da empresa, com entrega em 2027; PsiQuantum estende por três anos a produção de chips fotônicos na GlobalFoundries, com US$ 360 milhões até 2029; NSF lança prêmio de US$ 33 milhões para algoritmos quânticos que superem o clássico em energia, biotecnologia e finanças; BlueQubit e RIKEN medem 'efeito borboleta' em 64 qubits do Helios e alegam vantagem quântica heurística; Quobly amplia Série A para €140 milhões com €25 milhões do fundo de defesa francês e promete 100 qubits em 2027; Bradesco e USP concluem solução de criptografia pós-quântica e a levam para o segmento de empresas",

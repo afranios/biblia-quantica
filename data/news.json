@@ -1,5 +1,110 @@
 [
  {
+  "d": "18 dez 2026",
+  "y": "2026",
+  "t": "Microsoft antecipa de 2029 para o fim de 2027 a migração pós-quântica de produtos e serviços críticos",
+  "w": "Em post de 18 de dezembro, Mark Russinovich, CTO do Azure, anunciou que a meta de transição de produtos e serviços críticos para criptografia pós-quântica passou de 2029 para o fim de 2027, citando ameaças aceleradas por IA. A empresa entrou na Post-Quantum Cryptography Alliance, da Linux Foundation, para padronizar agilidade criptográfica por configuração, sem reescrever aplicações, e assinou declaração conjunta com Amazon, Anthropic, Apple, Cloudflare, Google, Meta, OpenAI e Oracle. Recomenda aos clientes inventário vivo de protocolos e algoritmos, TLS 1.3 em todas as redes, modo híbrido e segmentação do que não puder ser atualizado. O roteiro detalhado sai no fim de janeiro de 2027.",
+  "n": "O post não lista quais produtos são críticos nem dá datas para Windows, Azure ou Microsoft 365; o roteiro só vem em janeiro. A decisão se apoia nos achados não publicados de Anthropic e OpenAI, ainda sem revisão independente. Para clientes, é sinal de prazo, não garantia: a migração do lado da Microsoft não cobre aplicações, certificados e integrações próprias de cada empresa.",
+  "tags": [
+   "crypto",
+   "biz"
+  ],
+  "s": "Microsoft Security Blog",
+  "u": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/"
+ },
+ {
+  "d": "17 dez 2026",
+  "y": "2026",
+  "t": "Projeto de lei na Câmara cria marco quântico e fixa prazos de 2028, 2031 e 2035 para a migração pós-quântica",
+  "w": "O PL 6463/2026, do deputado Rodrigo Valadares (PL-SE), apresentado em 17 de dezembro, cria a Política Nacional de Tecnologias Quânticas, um plano decenal e um Plano Nacional de Transição Pós-Quântica. Para entidades críticas (órgãos públicos e operadores de infraestrutura crítica): inventário criptográfico e plano aprovado pela alta administração até 31/12/2028; sistemas críticos migrados para esquemas pós-quânticos ou híbridos até 31/12/2031; demais sistemas até 31/12/2035. Reguladores setoriais podem antecipar ou estender em até três anos. Compras públicas de TIC teriam de suportar PQC ou agilidade criptográfica dois anos após a lei. CMN e Banco Central regulariam o setor financeiro.",
+  "n": "É projeto recém-protocolado, sem relator, comissão ou regime de tramitação definidos; pode mudar ou não avançar. Não traz orçamento nem sanções específicas, e a definição de entidade crítica fica para regulamento. Há outro projeto, o PL 6175/2026, só para o governo federal, e o PL 2338/2023, de IA, ainda não foi votado, o que indica fragmentação.",
+  "tags": [
+   "br",
+   "crypto",
+   "money"
+  ],
+  "s": "Câmara dos Deputados",
+  "u": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667434"
+ },
+ {
+  "d": "17 dez 2026",
+  "y": "2026",
+  "t": "Instituto Eldorado cria AI-Quantum Factory em Campinas com computador IQM Spark e acesso a máquina de 54 qubits",
+  "w": "O Instituto de Pesquisas Eldorado anunciou em 17 de dezembro uma plataforma de pesquisa, desenvolvimento e inovação que combina IA, HPC e processamento quântico, inspirada nas AI Factories da EuroHPC. O contrato com a finlandesa IQM, assinado em setembro, inclui um IQM Spark a ser instalado na sede de Campinas no primeiro trimestre de 2027 e acesso remoto a um sistema de 54 qubits na Europa a partir de 2027, para modelar e testar antes de o hardware chegar. Fluxo proposto: HPC simula, IA orienta a escolha de alternativas e a QPU executa uma etapa específica. Setores alvo: saúde, manufatura, logística, óleo e gás, clima e finanças. Será o primeiro computador quântico da IQM na América do Sul.",
+  "n": "Valor do investimento, fonte dos recursos, parceiros e condições de acesso não foram divulgados; os termos dependem de cada projeto. O instituto não informou quantos qubits terá o Spark, modelo de entrada da IQM, nem fidelidades. Nenhum caso de uso com resultado foi apresentado: a oferta é de infraestrutura e serviços, com a máquina ainda por chegar.",
+  "tags": [
+   "br",
+   "hw",
+   "biz"
+  ],
+  "s": "Instituto Eldorado / Convergência Digital",
+  "u": "https://convergenciadigital.com.br/inovacao/instituto-eldorado-cria-ai-quantum-factory-no-brasil/"
+ },
+ {
+  "d": "17 dez 2026",
+  "y": "2026",
+  "t": "Alice & Bob e Antoine Joux reduzem a 1.200 qubits lógicos a estimativa para fatorar RSA-2048 com Shor",
+  "w": "O preprint Shor Cuts (arXiv, 17 de dezembro), de pesquisadores da Alice & Bob com o criptógrafo Antoine Joux (CISPA e Paris-Saclay), melhora as três etapas do algoritmo de Shor. Contra o estado da arte de Gidney (2025), com 1.432 qubits lógicos, 713 milhões de portas Toffoli por execução e 9,2 execuções em média: a versão rápida usa 1.388 qubits lógicos, 690 milhões de Toffoli e 8,03 execuções, cortando o total esperado de 6,56 para 5,54 bilhões de Toffoli (até 20% a menos); a versão econômica em espaço desce a 1.200 qubits lógicos, com 44,4 execuções e 24 bilhões de Toffoli. Os ganhos vêm de pré-processamento sobre como chaves RSA são geradas, aritmética em fase e menos rodadas.",
+  "n": "São números lógicos, independentes de hardware: nenhum computador tolerante a falhas executa circuitos dessa escala, e o preprint não tem revisão por pares. A economia de qubits custa quase quatro vezes mais portas na versão de 1.200 qubits. Empresa interessada entre os autores; a estimativa de 22.593 qubits físicos de gato em 3,14 dias é de trabalho anterior da própria Alice & Bob.",
+  "tags": [
+   "crypto"
+  ],
+  "s": "Alice & Bob / arXiv",
+  "u": "https://arxiv.org/abs/2612.28634"
+ },
+ {
+  "d": "17 dez 2026",
+  "y": "2026",
+  "t": "ORCA levanta £32 milhões em Série B e recebe £11,8 milhões do ProQure para computador fotônico não linear no NQCC",
+  "w": "A britânica ORCA Computing fechou em 17 de dezembro rodada de £32 milhões liderada por Quantonation e Moulton Goodies, com National Security Strategic Investment Fund, Verve Ventures, Paeonia e TISI; o total captado chega a £56,3 milhões. Em paralelo, o governo do Reino Unido destinou £11,8 milhões, via ProQure, para a empresa construir no National Quantum Computing Centre o que chama de primeiro computador quântico fotônico não linear. A ORCA diz ter 12 sistemas instalados e mais de 35 parceiros; o dinheiro vai para expansão comercial e mais unidades do acelerador PT-3, lançado em outubro e instalado no laboratório da Digital Realty em Canary Wharf. Graham Cairns, ex-Sharp, assume como CTO.",
+  "n": "Nenhum número de desempenho do PT-3 ou do sistema não linear foi divulgado: nem qubits, nem fidelidade, nem comparação com clássico. Primeiro computador fotônico não linear é definição da própria empresa. Os 12 sistemas instalados não vêm com casos de uso ou receita, e o ProQure é contrato de desenvolvimento de dois anos, não compra de máquina pronta.",
+  "tags": [
+   "money",
+   "hw"
+  ],
+  "s": "ORCA Computing",
+  "u": "https://orcacomputing.com/orca-computing-secures-32m-series-b-appoints-new-cto-and-wins-landmark-government-investment/"
+ },
+ {
+  "d": "16 dez 2026",
+  "y": "2026",
+  "t": "D-Wave vende seu primeiro computador de portas lógicas: 17 qubits para a QuantumCT por US$ 15 milhões",
+  "w": "A QuantumCT, parceria público-privada de Connecticut apoiada por UConn, Yale e pelo governo estadual, assinou em 16 de dezembro contrato de US$ 15 milhões por um sistema supercondutor de 17 qubits com arquitetura dual-rail e detecção de erros em hardware, que a D-Wave instalará e manterá em New Haven. É o primeiro cliente de gate model da empresa, conhecida pelo recozimento quântico. A D-Wave diz ter concluído a calibração das portas de um e dois qubits e estar avaliando operações com detecção e correção de erros; o roteiro de junho de 2026 mira 100 qubits lógicos com mais de 1 milhão de operações. A QuantumCT também terá acesso aos sistemas de recozimento para seus membros.",
+  "n": "Dezessete qubits físicos não executam nada além de demonstrações; nenhuma fidelidade de porta ou taxa de erro lógico foi divulgada. A receita será reconhecida ao longo da instalação, sem data de entrega informada, e o comprador é um consórcio público, não uma empresa com caso de uso. A meta de 100 qubits lógicos é promessa de roteiro.",
+  "tags": [
+   "hw",
+   "money",
+   "biz"
+  ],
+  "s": "D-Wave",
+  "u": "https://www.dwavequantum.com/news/quantumct-enters-15m-purchase-agreement-d-wave-gate-model-quantum-computer"
+ },
+ {
+  "d": "10 dez 2026",
+  "y": "2026",
+  "t": "Simulação em CPU com quatro threads reproduz o benchmark de 65 qubits do Quantum Echoes do Google",
+  "w": "Preprint de Pablo Bermejo (DIPC, País Basco) e Marco Cerezo (Los Alamos), de 10 de dezembro, apresenta a simulação de núcleo coerente (CCS) e a aplica aos correlatores OTOC do experimento Quantum Echoes, publicado pelo Google na Nature em outubro de 2025. Nos circuitos de 65 qubits de segunda ordem, apresentados como regime de vantagem quântica verificável, a CCS atinge relação sinal-ruído de 2,24 contra os dados do Willow, em 151 segundos por circuito com quatro threads de CPU e 0,29 GiB de memória; o Google havia estimado 3,2 anos no supercomputador Frontier por redes tensoriais, contra 2,1 horas na máquina. Em 40 qubits, a CCS supera o Willow (SNR 8,20 contra 3,9).",
+  "n": "Sem revisão por pares. Em 65 e 95 qubits a comparação é com dados experimentais, não com referência exata, e os autores não separam o erro da CCS do erro do Willow e do pós-processamento do Google. SNR mede concordância de flutuações, não valores absolutos. O método atinge observáveis específicos, não a dinâmica completa; pede-se reavaliação dos OTOCs como prova de vantagem, sem negá-la em geral.",
+  "tags": [
+   "adv"
+  ],
+  "s": "arXiv (DIPC / Los Alamos)",
+  "u": "https://arxiv.org/abs/2612.17283"
+ },
+ {
+  "d": "9 dez 2026",
+  "y": "2026",
+  "t": "Google e KTH estimam que 13 computadores quânticos em rede recuperariam uma chave de Bitcoin em 21 segundos",
+  "w": "Preprint de Khattar, Zalcman, Babbush e Gidney (Google Quantum AI) com Martin Ekerå (KTH), de 9 de dezembro, divide o algoritmo de Shor para logaritmo discreto em fase pré-chave, que prepara as máquinas, e pós-chave, que depende da chave. Distribuída por uma frota, a recuperação de uma chave secp256k1 cai de cerca de 292 segundos em uma máquina para cerca de 21 segundos com 13 máquinas emaranhadas por rede quântica ou 37 coordenadas por rede clássica, cada uma com 1.457 qubits lógicos, ciclo de superfície de 1 µs e Toffoli de 15 µs. A chance modelada de ataque no momento do gasto no Bitcoin, antes da inclusão no bloco de 600 s, sobe de 61,4% para 96,6%; no Ethereum, de 0% para 9,8%.",
+  "n": "É estimativa de recursos, não demonstração: as máquinas não existem, o número de qubits físicos e a taxa de erro não são informados, e os autores admitem que rede quântica entre processadores supercondutores é desafio de engenharia não resolvido. Preprint sem revisão por pares. A conclusão é que confirmação rápida e endereços de uso único não substituem assinaturas pós-quânticas.",
+  "tags": [
+   "crypto",
+   "adv"
+  ],
+  "s": "Google Quantum AI / KTH / arXiv",
+  "u": "https://arxiv.org/abs/2612.13694"
+ },
+ {
   "d": "11 dez 2026",
   "y": "2026",
   "t": "EUA exigem licença mundial para exportar refrigeração criogênica, software e lasers de computadores quânticos",
